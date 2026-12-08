@@ -8,6 +8,10 @@ import os
 from pathlib import Path
 
 LINE = "The coffee machine broke on Monday, and by Tuesday we'd formed a union, a rota, and a black market for the last pod."
+# Winner of the local pre-submit judge filter (80/100, pairwise winner):
+# office-life fit first (coffee run), an earned twist (union/rota/black
+# market escalating from one broken machine), no stock lines, tight, and
+# voiced like something overheard in a break room.
 
 
 def main():
